@@ -3,71 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Image Display</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 20px;
-        }
-
-        .container {
-            background: white;
-            border-radius: 15px;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
-            padding: 30px;
-            max-width: 900px;
-            width: 100%;
-        }
-
-        h1 {
-            text-align: center;
-            color: #333;
-            margin-bottom: 30px;
-            font-size: 2em;
-        }
-
-        .image-wrapper {
-            text-align: center;
-            margin: 20px 0;
-        }
-
-        .image-wrapper img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-        }
-
-        .image-info {
-            margin-top: 20px;
-            padding: 15px;
-            background: #f8f9fa;
-            border-radius: 8px;
-            color: #666;
-            text-align: center;
-        }
-    </style>
+    <title>Window - Interactive Desktop</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <h1>Image Display</h1>
-        <div class="image-wrapper">
-            <img src="3d0ebd283dde2f15c48fae478e1a5164.png" alt="Display Image">
+    <div class="desktop">
+        <div class="taskbar">
+            <div class="start-button">Start</div>
+            <div class="taskbar-items"></div>
+            <div class="system-tray">
+                <span class="time" id="clock">12:00 PM</span>
+            </div>
         </div>
-        <div class="image-info">
-            <p><strong>Image:</strong> 3d0ebd283dde2f15c48fae478e1a5164.png</p>
+
+        <div class="window" id="window1">
+            <div class="window-header">
+                <div class="window-title">Welcome to Window</div>
+                <div class="window-controls">
+                    <button class="minimize-btn">_</button>
+                    <button class="maximize-btn">□</button>
+                    <button class="close-btn">×</button>
+                </div>
+            </div>
+            <div class="window-content">
+                <h2>Interactive Window Project</h2>
+                <p>This is a draggable and resizable window interface!</p>
+                <p>Try the following:</p>
+                <ul>
+                    <li>Drag the window by its title bar</li>
+                    <li>Click the minimize, maximize, or close buttons</li>
+                    <li>Create new windows using the button below</li>
+                </ul>
+                <button class="create-window-btn">Create New Window</button>
+            </div>
         </div>
     </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
